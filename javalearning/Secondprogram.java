@@ -8,7 +8,8 @@ public class Secondprogram {
 		Scanner in = new Scanner(System.in);
 		int a=in.nextInt();
 		int b=in.nextInt();
-		System.out.print("numbers are:"+a+" "+b);
+		System.out.print("numbers are:"+a+" "+b)
+			;
 	}
 
 }
